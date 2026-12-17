@@ -1,0 +1,1 @@
+{"alert_command":null,"alert_webhook":null,"backup_command":["./run-my-backup.sh"],"completion_log":"logs/backup-latest.log","completion_marker":"Backup complete.","history_file":"backup-verifier-history.jsonl","list_command":["your-object-store-cli","size","your-bucket-name","--json"],"state_file":"backup-verifier-state.json"}
